@@ -1,26 +1,17 @@
 Welcome to the property-listings-api wiki!
 
-# Run the image
+# Build the app in a docker container
 
-Running your image with -d runs the container in detached mode, leaving the container running in the background. The -p flag redirects a public port to a private port inside the container. Run the image you previously built:
+`$ npm run build`
 
-`docker run -p 8080:3000 -d metahues/property-listings-api`
-
-# Print the output of your app:
-
-Get container ID
-
-`$ docker ps`
+The app is now running on http://localhost:8080
+Print the output of your app:
 
 Print app output
 
 `$ docker logs <container id>`
 
-Example
-Running on http://localhost:8080
 If you need to go inside the container you can use the exec command:
-
-Enter the container
 
 `$ docker exec -it <container id> /bin/bash`
 
@@ -37,4 +28,4 @@ In the example above, Docker mapped the 8080 port inside of the container to the
 
 Now you can call your app using curl (install if needed via: sudo apt-get install curl):
 
-`$ curl -i localhost:49160`
+`$ curl -i localhost:8080`
