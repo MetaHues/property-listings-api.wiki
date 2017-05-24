@@ -8,17 +8,17 @@ Running your image with -d runs the container in detached mode, leaving the cont
 
 # Print the output of your app:
 
-//Get container ID
+Get container ID
      $ docker ps
 
-//Print app output
+Print app output
      $ docker logs <container id>
 
-//Example
+Example
 Running on http://localhost:8080
 If you need to go inside the container you can use the exec command:
 
-//Enter the container
+Enter the container
      $ docker exec -it <container id> /bin/bash
 
 # Test
@@ -26,7 +26,7 @@ If you need to go inside the container you can use the exec command:
 To test your app, get the port of your app that Docker mapped:
      $ docker ps
 
-//Example
+Example
      ID            IMAGE                                COMMAND    ...   PORTS
      ecce33b30ebf  <your username>/node-web-app:latest  npm start  ...   49160->8080
 In the example above, Docker mapped the 8080 port inside of the container to the port 49160 on your machine.
