@@ -3,31 +3,31 @@ Welcome to the property-listings-api wiki!
 # Run the image
 
 Running your image with -d runs the container in detached mode, leaving the container running in the background. The -p flag redirects a public port to a private port inside the container. Run the image you previously built:
-$ docker run -p 49160:8080 -d <your username>/node-web-app
+`$ docker run -p 49160:8080 -d <your username>/node-web-app`
 
 # Print the output of your app:
 
 Get container ID
-$ docker ps
+`$ docker ps`
 
 Print app output
-$ docker logs <container id>
+`$ docker logs <container id>`
 
 Example
 Running on http://localhost:8080
 If you need to go inside the container you can use the exec command:
 
 Enter the container
-$ docker exec -it <container id> /bin/bash
+`$ docker exec -it <container id> /bin/bash`
 
 # Test
 To test your app, get the port of your app that Docker mapped:
-$ docker ps
+`$ docker ps`
 
 Example
-ID            IMAGE                                COMMAND    ...   PORTS
-ecce33b30ebf  <your username>/node-web-app:latest  npm start  ...   49160->8080
+`ID            IMAGE                                COMMAND    ...   PORTS`
+`ecce33b30ebf  <your username>/node-web-app:latest  npm start  ...   49160->8080`
 In the example above, Docker mapped the 8080 port inside of the container to the port 49160 on your machine.
 
 Now you can call your app using curl (install if needed via: sudo apt-get install curl):
-$ curl -i localhost:49160
+`$ curl -i localhost:49160`
