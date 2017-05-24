@@ -4,7 +4,7 @@ Welcome to the property-listings-api wiki!
 
 Running your image with -d runs the container in detached mode, leaving the container running in the background. The -p flag redirects a public port to a private port inside the container. Run the image you previously built:
 
-`$ docker run -p 49160:8080 -d metahues/property-listings-api`
+`docker run -p 8080:3000 -d metahues/property-listings-api`
 
 # Print the output of your app:
 
